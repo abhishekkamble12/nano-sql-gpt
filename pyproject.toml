@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "text2sql-from-scratch"
+version = "0.1.0"
+description = "A from-scratch transformer for schema-grounded text-to-SQL"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "datasets>=2.18",
+    "matplotlib>=3.7",
+    "numpy>=1.24",
+    "torch>=2.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+demo = ["gradio>=4.0"]
+
+[project.scripts]
+text2sql-train = "text2sql.train:main"
+
+[tool.setuptools.packages.find]
+include = ["text2sql*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Keep trained checkpoints and local run outputs out of Git.
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+artifacts/
+artifacts-*/
